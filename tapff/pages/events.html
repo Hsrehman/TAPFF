@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - TAPFF</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/tapff/styles/header.css">
+    <link rel="stylesheet" href="/tapff/styles/pages.css">
+    <link rel="icon" type="image/x-icon" href="/tapff/assets/images/favicon.ico">
+    <style>
+        /* Event-specific images */
+        .event-image.conference {
+            background-image: url('../assets/images/conference.jpg');
+        }
+        .event-image.cultural {
+            background-image: url('../assets/images/cultural-event.jpg');
+        }
+        .event-image.workshop {
+            background-image: url('../assets/images/workshop.jpg');
+        }
+        .event-image.festival {
+            background-image: url('../assets/images/festival.jpg');
+        }
+    </style>
+</head>
+<body>
+    <!-- Header will be loaded here by header-utils.js -->
+    <div id="header-placeholder"></div>
+
+    <!-- Page Header -->
+    <header class="page-header events-header">
+        <div class="container">
+            <h1>Upcoming Events</h1>
+            <p>Join us for our upcoming events and activities across Türkiye, Azerbaijan, and Pakistan</p>
+        </div>
+    </header>
+
+    <!-- Events Section -->
+    <section class="events-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Upcoming <span class="text-gradient">Events</span></h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Mark your calendars for these exciting events</p>
+            </div>
+
+            <div class="events-timeline">
+                <!-- Upcoming Events -->
+                <div class="timeline-section">
+                    <h3 class="timeline-title">Upcoming</h3>
+                    
+                    <!-- Event 1 -->
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="event-day">15</span>
+                            <span class="event-month">JUN</span>
+                            <span class="event-year">2025</span>
+                        </div>
+                        <div class="event-image conference"></div>
+                        <div class="event-content">
+                            <span class="event-category"><i class="fas fa-chalkboard-teacher"></i> Conference</span>
+                            <h3>Annual Trilateral Conference 2025</h3>
+                            <div class="event-meta">
+                                <span><i class="far fa-clock"></i> 9:00 AM - 5:00 PM (GMT+3)</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Istanbul, Türkiye</span>
+                            </div>
+                            <p class="event-description">Join thought leaders, policymakers, and experts from Türkiye, Azerbaijan, and Pakistan for our flagship annual conference. This year's theme is "Strengthening Trilateral Ties in a Changing World."</p>
+                            <div class="event-footer">
+                                <a href="#" class="btn btn-primary">Register Now <i class="fas fa-arrow-right"></i></a>
+                                <span class="event-seats"><i class="fas fa-users"></i> Limited Seats Available</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Event 2 -->
+                    <div class="event-card">
+                        <div class="event-date">
+                            <span class="event-day">22</span>
+                            <span class="event-month">JUL</span>
+                            <span class="event-year">2025</span>
+                        </div>
+                        <div class="event-image cultural"></div>
+                        <div class="event-content">
+                            <span class="event-category"><i class="fas fa-music"></i> Cultural Festival</span>
+                            <h3>Unity in Diversity Festival</h3>
+                            <div class="event-meta">
+                                <span><i class="far fa-clock"></i> 10:00 AM - 8:00 PM (GMT+4)</span>
+                                <span><i class="fas fa-map-marker-alt"></i> Baku, Azerbaijan</span>
+                            </div>
+                            <p class="event-description">Experience the rich cultural heritage of our three nations through music, dance, art exhibitions, and culinary delights. A celebration of our shared values and unique traditions.</p>
+                            <div class="event-footer">
+                                <a href="#" class="btn btn-primary">Get Tickets <i class="fas fa-ticket-alt"></i></a>
+                                <span class="event-seats"><i class="fas fa-info-circle"></i> Free Entry</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Past Events -->
+                <div class="timeline-section past-events">
+                    <h3 class="timeline-title">Past Events</h3>
+                    
+                <!-- Past Events (initially hidden) -->
+                <div id="pastEvents" class="past-events" style="display: none;">
+                    <!-- Past Event 1 -->
+                    <div class="event-card past-event">
+                        <div class="event-date past">
+                            <span class="event-day">20</span>
+                            <span class="event-month">AUG</span>
+                        </div>
+                        <div class="event-details">
+                            <h3>Independence Day Celebration</h3>
+                            <p class="event-meta">
+                                <i class="far fa-clock"></i> 5:00 PM - 10:00 PM
+                                <i class="fas fa-map-marker-alt"></i> Virtual Event
+                            </p>
+                            <p>Celebrating the independence days of our three nations with cultural performances and speeches.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section bg-light">
+        <div class="container">
+            <h2>Have an Event Idea?</h2>
+            <p>We're always looking for new event ideas and partnerships.</p>
+            <a href="../index.html#contact" class="btn btn-primary">Contact Us</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <div class="footer-logo-container">
+                        <img src="../LOGO/WhatsApp Image Sept 3 2025.jpeg" alt="TAPFF Logo" class="footer-logo-img">
+                        <span class="footer-logo-text">TAPFF</span>
+                    </div>
+                    <p>Promoting peace, progress, and brotherhood among Türkiye, Azerbaijan, and Pakistan.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#about">About</a></li>
+                        <li><a href="programs.html">Programs</a></li>
+                        <li><a href="events.html">Events</a></li>
+                        <li><a href="../index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> info@tapff.org</p>
+                    <p><i class="fas fa-phone"></i> +1 (234) 567-890</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 TAPFF. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="/tapff/js/header-utils.js"></script>
+    <script src="/tapff/main.js"></script>
+    <script>
+        // Toggle past events
+        document.getElementById('togglePastEvents').addEventListener('click', function() {
+            const pastEvents = document.getElementById('pastEvents');
+            const icon = this.querySelector('i');
+            
+            if (pastEvents.style.display === 'none' || !pastEvents.style.display) {
+                pastEvents.style.display = 'block';
+                this.innerHTML = 'Hide Past Events <i class="fas fa-chevron-up"></i>';
+            } else {
+                pastEvents.style.display = 'none';
+                this.innerHTML = 'Show Past Events <i class="fas fa-chevron-down"></i>';
+            }
+        });
+    </script>
+</body>
+</html>

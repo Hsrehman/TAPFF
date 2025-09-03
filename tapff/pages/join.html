@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join the Forum - TAPFF</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="/tapff/styles/header.css">
+    <link rel="stylesheet" href="/tapff/styles/pages.css">
+    <link rel="icon" type="image/x-icon" href="/tapff/assets/images/favicon.ico">
+    <style>
+        /* Join Page Specific Styles */
+        .join-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('../assets/images/join-bg.jpg') center/cover no-repeat;
+            color: white;
+            padding: 120px 0 80px;
+            text-align: center;
+            position: relative;
+        }
+
+        .join-form {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 3rem 0;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            color: var(--color-dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--color-turkey-red);
+            box-shadow: 0 0 0 2px rgba(200, 16, 46, 0.2);
+        }
+
+        .btn-submit {
+            background-color: var(--color-turkey-red);
+            color: white;
+            border: none;
+            padding: 0.75rem 2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: inline-block;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-submit:hover {
+            background-color: #b8142f;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(200, 16, 46, 0.3);
+        }
+
+        .membership-benefits {
+            background-color: var(--color-light);
+            padding: 4rem 0;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .benefit-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-icon {
+            font-size: 2.5rem;
+            color: var(--color-turkey-red);
+            margin-bottom: 1rem;
+        }
+
+        @media (max-width: 768px) {
+            .join-header {
+                padding: 100px 0 60px;
+            }
+            
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header will be loaded here by header-utils.js -->
+    <div id="header-placeholder"></div>
+
+    <!-- Page Header -->
+    <header class="page-header join-header">
+        <div class="container">
+            <h1>Join the TAPFF Community</h1>
+            <p>Become part of our growing network of professionals, students, and cultural enthusiasts</p>
+        </div>
+    </header>
+
+    <!-- Membership Form Section -->
+    <section class="join-form">
+        <div class="container">
+            <div class="section-header">
+                <h2>Membership <span class="text-gradient">Application</span></h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Fill out the form below to join our community</p>
+            </div>
+
+            <form id="membershipForm" class="membership-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="lastName">Last Name *</label>
+                        <input type="text" id="lastName" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" class="form-control">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country of Residence *</label>
+                    <select id="country" class="form-control" required>
+                        <option value="">Select a country</option>
+                        <option value="Türkiye">Türkiye</option>
+                        <option value="Azerbaijan">Azerbaijan</option>
+                        <option value="Pakistan">Pakistan</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="city">City *</label>
+                    <input type="text" id="city" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="profession">Profession/Occupation *</label>
+                    <input type="text" id="profession" class="form-control" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="organization">Organization/Institution</label>
+                    <input type="text" id="organization" class="form-control">
+                </div>
+
+                <div class="form-group">
+                    <label for="businessNature">Nature of Business/Organization *</label>
+                    <input type="text" id="businessNature" class="form-control" required 
+                           placeholder="e.g., Technology, Education, Healthcare, Non-profit, etc.">
+                    <small class="form-text">Please describe the primary focus or industry of your business or organization</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="otherMemberships">Are you a member of any professional organizations? (Optional)</label>
+                    <input type="text" id="otherMemberships" class="form-control" 
+                           placeholder="e.g., Chamber of Commerce, Trade Association, etc.">
+                    <small class="form-text">Please list any other professional organizations or memberships you currently hold</small>
+                </div>
+
+                <div class="form-group">
+                    <label>Have you attended any trade fairs, expos, or exhibitions? (Optional)</label>
+                    <select id="expoToggle" class="form-control" style="margin-bottom: 10px;">
+                        <option value="">-- Select --</option>
+                        <option value="yes">Yes</option>
+                        <option value="no">No</option>
+                    </select>
+                    
+                    <div id="expoDetails" style="display: none;">
+                        <label for="expoExperience">Please specify which ones:</label>
+                        <input type="text" id="expoExperience" class="form-control" 
+                               placeholder="e.g., ITB Berlin, GITEX, World Expo, etc.">
+                        <small class="form-text">List any relevant trade fairs, expos, or exhibitions you have attended</small>
+                    </div>
+                </div>
+                
+                <script>
+                    document.getElementById('expoToggle').addEventListener('change', function() {
+                        const expoDetails = document.getElementById('expoDetails');
+                        expoDetails.style.display = this.value === 'yes' ? 'block' : 'none';
+                        if (this.value !== 'yes') {
+                            document.getElementById('expoExperience').value = '';
+                        }
+                    });
+                </script>
+
+                <div class="form-group">
+                    <label for="message">Why do you want to join TAPFF? *</label>
+                    <textarea id="message" class="form-control" rows="4" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="terms" required>
+                        I agree to the <a href="#" style="color: var(--color-turkey-red);">Terms and Conditions</a> and 
+                        <a href="#" style="color: var(--color-turkey-red);">Privacy Policy</a> *
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit Application</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Membership Benefits Section -->
+    <section class="membership-benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>Membership <span class="text-gradient">Benefits</span></h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Why join the TAPFF community?</p>
+            </div>
+
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Networking</h3>
+                    <p>Connect with professionals and like-minded individuals from Türkiye, Azerbaijan, and Pakistan.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <h3>Exclusive Events</h3>
+                    <p>Get access to member-only events, workshops, and cultural programs.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Learning</h3>
+                    <p>Participate in educational programs and skill development workshops.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Volunteer</h3>
+                    <p>Contribute to meaningful projects and make a difference in our communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section bg-light">
+        <div class="container">
+            <h2>Have Questions?</h2>
+            <p>Contact us at <a href="mailto:membership@tapff.org" style="color: var(--color-turkey-red);">membership@tapff.org</a> for more information about membership.</p>
+        </div>
+    </section>
+
+    <!-- Footer will be loaded here by footer-utils.js if you have one -->
+    
+    <!-- Load Header -->
+    <script src="/tapff/js/header-utils.js"></script>
+    <script>
+        // Initialize header
+        document.addEventListener('DOMContentLoaded', function() {
+            // This will be handled by header-utils.js
+        });
+
+        // Form submission handling
+        document.getElementById('membershipForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Here you would typically send the form data to your server
+            alert('Thank you for your application! We will review your information and get back to you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
